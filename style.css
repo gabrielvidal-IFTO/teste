@@ -1,0 +1,107 @@
+body{
+background-color: rgb(235, 234, 211);
+}
+
+h1{
+color: rgb(58, 59, 59);
+font-size: 20px;
+font-weight: bolder;
+text-align: center;
+}
+
+p{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: rgb(0, 0, 0);
+}
+
+.h{
+color: brown;
+font-size: 40px;
+font-weight: bolder;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h2{
+  text-align: center;
+  font-family: 'lora';
+
+
+}
+header{
+  background-color: rgb(3, 37, 68);
+  background-size:cover;
+  background-position: center;
+  padding: 50px 0;
+  
+}
+
+.header-container {
+background-color: #0c204c; /* O azul escuro */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 0; /* GARANTA que o padding de baixo seja ZERO */
+    height: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+    z-index: 10;
+
+}
+.container-imagem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conteudo-principal{
+background-color: rgba(216, 206, 184, 0.993);
+padding: 100px;
+border-radius: 5px;
+margin-top: auto;
+display: block;
+max-width: 800px ;
+margin: 30px auto;
+
+}
+.logo img {
+    width: 100px;  
+    height: auto; 
+}
+.site-title {
+      
+      font-family: 'Lora';
+      font-size: 40px; 
+      text-transform: uppercase; 
+      letter-spacing: 5px; 
+      margin: 0; 
+  }
+.nav-bar{
+background-color: antiquewhite;
+width: 100%; 
+display: flex;
+justify-content: center;
+}
+
+.nav-bar a {
+  display: inline-block;
+  text-decoration: none;
+  font-family: 'lora';
+  text-transform: uppercase;
+  padding: 15px 40px;
+  color: #0c204c;
+  transition: 0.3s;
+  border-right: 1px solid rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+.nav-bar a:last-child {
+    border-right: none;
+}
+.nav-bar a:hover {
+   background-color: #d1c8af; 
+    color: #000;
+}
+html {
+    scroll-behavior: smooth;
+}
